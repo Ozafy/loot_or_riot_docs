@@ -24,17 +24,18 @@ Try and get what you can, they help a ton. If you receive [Heart of Hakkar](http
 Get them on every item you can, but let's be real +3 stats instead of +4 is fine ;). If your gear is not properly enchanted, you will have less opportunities to raid.
 # Add-ons
 ### Required:
-DBM: https://www.curseforge.com/wow/addons/deadly-boss-mods
-DBM-Vanilla: https://www.curseforge.com/wow/addons/dbm-vanilla
-Gargul (Loot): https://www.curseforge.com/wow/addons/gargul
+[DBM](https://www.curseforge.com/wow/addons/deadly-boss-mods)
+[DBM-Vanilla](https://www.curseforge.com/wow/addons/dbm-vanilla)
+[Gargul (Loot)](https://www.curseforge.com/wow/addons/gargul)
 ### Suggested:
-Nova world buffs: https://www.curseforge.com/wow/addons/nova-world-buffs
-Weakauras: https://www.curseforge.com/wow/addons/weakauras-2
-Decursive: https://www.curseforge.com/wow/addons/decursive
+[Nova world buffs](https://www.curseforge.com/wow/addons/nova-world-buffs)
+[Weakauras](https://www.curseforge.com/wow/addons/weakauras-2)
+[Healbars](https://www.curseforge.com/wow/addons/healbarsclassic-revived)
+[Leatrix Plus (QoL)](https://www.curseforge.com/wow/addons/leatrix-plus)
 ### Worth a look:
-Details (threat (and damage)): https://www.curseforge.com/wow/addons/details
-Leatrix Plus (QoL): https://www.curseforge.com/wow/addons/leatrix-plus
-Nova Consumes helper: https://www.curseforge.com/wow/addons/nova-consumes-helper
+[Details (threat (and damage))](https://www.curseforge.com/wow/addons/details)
+[Nova Consumes helper](https://www.curseforge.com/wow/addons/nova-consumes-helper)
+[Decursive](https://www.curseforge.com/wow/addons/decursive)
 
 # Guildbank
 
