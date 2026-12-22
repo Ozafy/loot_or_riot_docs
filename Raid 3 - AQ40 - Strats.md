@@ -9,7 +9,7 @@
 - Interrupt Arcane Explosion.
 - CC mind controlled person.
 - Boss splits at 75%, 50%, 25%.
-    - Split into groups and kill each.
+    - Split into groups and kill clones for 75% and 50%, kill boss in the last split.
 
 ## Unboon
 ## Trash 2:
@@ -18,10 +18,10 @@
 	- Kill Brainwasher first
 	- Kill Guardians one by one, care for charge at 30%. Tank against wall or with LoS. Possible fall damage.
 - Warriors
-	- Spawn bores on death. Kill one at a time.
+	- Spawn bores on death. Kill at the same time.
 	- Can AoE taunt + lip (even right before death)
 ## Bug Trio
-- Tank Bugs stacked till fart froim kri.
+- Tank Bugs stacked till fart from kri.
 - Princess Yauj (blue)
     - Fears melee.
     - Heals other bugs.
@@ -33,13 +33,12 @@
     - Charges & knocks back.
     - Enrages other bugs when killed.
 ## Battleguard Sartura
-
-- Tank 3 adds against wall.
+- Tank 3 adds together.
     - Kill adds first, stack, stun and aoe/cleave.
     - rotate taunts (incl dps warriors) + mocking blows
     - Stun everything.
 - Ranged spread out, kite if fixated, use LIPs
-- Avoid Boss's whirlwind (detect magic). Stun when no WW. Taunt rotation with min 3 tanks.
+- Avoid Boss's whirlwind. Stun when no WW. Taunt rotation with min 3 tanks.
 - Enrage at 20%.
 ## Trash 3 (Tunnel):
 - Move
@@ -48,7 +47,7 @@
 - ### STOP IN ALCOVE BOSS HAS HUGE AGGRO
 ## Fankriss the Unyielding
 - Boss cleaves.
-- Tank swap at 4 stacks.
+- Tank swap at 4-5 stacks.
     - OT pick up adds.
 - DPS kill adds immediately, prioritize worm.
 ## Trash 4:
@@ -56,29 +55,27 @@
 	- Cleanse poison
 - Wasps
 	- Cleanse poison
-	- Pull lasher away, tank with 2 tanks for aggro drop and WW (detect magic)
+	- Pull lasher away, tank with 2 tanks for aggro drop and WW
 	- Melee on stingers, ranged on lasher
 ## Viscidus
 - Must attack 200 times with Frost damage.
     - Frost Wands or Mage's rank 1 Frostbolt.
     - Melee can use [Frost Oil](https://classic.wowhead.com/item=3829/frost-oil).
-- Once frozen, only melee attacks work.
+- Once frozen, only melee attacks.
 - Boss splits into adds, kill as many as possible. Spread raid in quadrants.
 - Right before he reforms > jump + sappers >  STOP ALL HEALING
 ## Princess Huhuran
-- Wear Nature Resist gear as you see fit. GNPP before pull.
-- Don't dispel melee (only Tank).
+- Wear Nature Resist gear as you see fit.
+- Don't dispel anyone except the tank.
 - Ranged spread out.
 - Hunters Tranq Shot when Boss enrages.
-- At 30% all paladins and dwarves run in and hug the boss with shield or stoneform. Use second GNPP.
-
+- At 30% all paladins and dwarves run in and hug the boss with shield or stoneform. Melee use GNPP.
 ## Boon
 ## Trash 5:
 - Defenders
-	- stack in a melee and ranged group 
+	- prepare melee and ranged group, stack as one.
 	- Meteor vs Plague: Plagued run out (small range, but do run out)
 	- Shadow storm vs Thunderclap: one stack vs two stacks
-	- Reflect: Detect magic
 	- Enrage vs Explode: Heals vs EVERYBODY Run
 ## Unboon
 ## Twin Emperors
@@ -89,15 +86,13 @@
 - OT pick up adds.
 - Tank CD/Shield/Pot on Unbalancing Strike.
 - Avoid bug explosions and blizzards.
-- Bosses swap positions every ~30 seconds (aggro drop).
 - Only tanks should be closest to boss on TP.
 ## Trash 6:
 - Slayers
 	- AoE Silence
 	- Cleave
-	- Tranq enrage
 	- Knockback so tank vs wall
-	- Stack per 2
+	- Stack per 2, 3 possible but warn melee
 - Champion
 	- 2 Tanks
 	- Knockback so tank vs wall

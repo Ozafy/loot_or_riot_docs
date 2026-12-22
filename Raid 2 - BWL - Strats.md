@@ -11,11 +11,7 @@ Mark "Safe" ranged
 - DPS stay below OT(s)
 - DPS to the side (melee far side) | Has cleave
 - Get Burning adrenaline -> RUN OUT
-- #### LoH before pull
-- ## Talk to boss's ass, then stand under new ass position - 5s left -> Bloodrage, Death Wish, Recklessness, Defensive stance, Diamond Flask, Mighty Rage Potion, spam HS + Bloodrage
-- ## HS IMEDIATLY IF ADRENALINE
-# Trash
-- Have mage pull techies and hunters pull out mobs
+- #### LoH tank before pull
 # Broodlord
 - Tank in far door corner
 - Melee other corner
@@ -23,15 +19,14 @@ Mark "Safe" ranged
 - Boss cleave drops aggro > tanks on top of each other
 - If aoe damage to high, melee LOS
 - knockback
-- #### Use diamond flask
+# Trash
+- Have mage pull techies and hunters pull out mobs
 # Firemaw
 - **TANKS ONY CLOAK**
 - Tank in door facing techie room
-- Offtank left of door and taunt in 90 degree angle
-- Some healers with tank
+- Offtank left of door and taunt in 90 degree angle before wing buffet
+- Most healers with tank
 - Melee and some healers behind boss, 4 stacks > move out of los
-- Knockback drops aggro, needs to be taken by offtanks
-- #### Use diamond flask
 # Ebonroc
 - **TANKS ONY CLOAK**
 - Tank boss in corner
@@ -40,7 +35,7 @@ Mark "Safe" ranged
 # Flamegor
 - **TANKS ONY CLOAK**
 - DPS and healers behind
-- Tank gets knocked back -> OT taunt before knockback
+- OT one wall, taunt before wing buffet.
 - Tranq shot enrage
 # Chromaggus
 - If you get bronze, use hourglass sand
@@ -49,24 +44,22 @@ Mark "Safe" ranged
 - Tranq shot enrage
 - Dispell EVERYTHING
 - CDs at 20% for enrage
-- #### Use diamond flask
 
 # Nefarian
 - **ONY CLOAK**
 - Split by doors, prio Chromtic drakonids, make one pile
-- Tank on platform
-- Kill adds during fight
+- Tank where he lands
 - Avoid the fear every 30s with los or 30y range, fear ward tank 
 - At 20% adds from p1 respawn, mages nuke, paladins bop mages
-- Decurses
+- Decurse
 - #### Important class calls:
 - Warrior - forced Berserker Stance; big heals, watch threat.
 - Mage - polymorphs raid members; dispells on tank
 - Priest - direct healing causes damage; only use Renew and PW: Shield.
-- Rogue - teleported and rooted; tanks should move boss
-- Warlock - each summons 2 Infernals; Kill asap
 - #### other calls
-- Druid - forced into cat form; stay back and just wait.
+- Rogue - teleported and rooted; tanks should turn boss 180.
+- Warlock - each summons 2 Infernals; Kill asap
+- Druid - forced into cat form.
 - Hunter - ranged weapon breaks; unequip ranged weapon before every call, then re-equip once safe.
-- Paladin - casts BoP on boss; everyone stop attacking.
+- Paladin - casts BoP on boss; Paladins bubble.
 
