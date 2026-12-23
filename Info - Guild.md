@@ -45,7 +45,7 @@ Post the item(s) you want and the item you're replacing/upgrading in #bank-reque
 We will only keep "rare" raid loot in the GB (tier 1, scales, leather, books, recipes, idols, etc). Other stuff (coins, blues, greens, etc) will be auctioned for the GB's gold.
 Raiders can put in requests for mats to craft things for their os/alts. Members can too at 50% the going AH rate.
 Crafted BoE's are for member's mains only at 50% material cost.
-
+Items for rep can be requested by raiders and their alts at 50% cost.
 
 Also, make sure you have 'Show All Channels' toggled:
 ![[Pasted image 20260404124341.png]]
